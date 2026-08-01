@@ -1,0 +1,19 @@
+# Season values are starters and must be revisited after choosing a historical dataset.
+data_config: data.yaml
+features_config: features.yaml
+
+experiment:
+  random_seed: 42
+  training_seasons:
+    - "2021-22"
+    - "2022-23"
+  validation_season: "2023-24"
+  test_season: "2024-25"
+  metrics:
+    - mae
+    - rmse
+    - gameweek_spearman
+  baseline_models:
+    - position_mean
+    - recent_average
+

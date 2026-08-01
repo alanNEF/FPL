@@ -1,0 +1,52 @@
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python, tests, typing, coverage, and builds
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Data and API snapshots (keep the directory markers)
+data/raw/historical/*
+!data/raw/historical/.gitkeep
+data/raw/api_snapshots/*
+!data/raw/api_snapshots/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.parquet
+
+# Models, notebooks, and generated reports
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.pt
+*.pth
+.ipynb_checkpoints/
+reports/figures/*
+!reports/figures/.gitkeep
+
+.codex/
+graphify-out/
+
+codex/

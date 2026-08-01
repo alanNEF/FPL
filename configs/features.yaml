@@ -1,0 +1,24 @@
+features:
+  rolling_windows: [3, 5, 10]
+  target_column: total_points
+  identifier_columns:
+    - season
+    - gameweek
+    - fixture_id
+    - player_id
+    - player_code
+  forbidden_current_fixture_columns:
+    - total_points
+    - minutes
+    - goals_scored
+    - assists
+    - clean_sheets
+    - goals_conceded
+    - bonus
+    - bps
+  planned_feature_groups:
+    - lagged_player_form
+    - lagged_minutes
+    - opponent_strength
+    - fixture_context
+

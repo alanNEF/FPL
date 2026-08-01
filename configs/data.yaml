@@ -1,0 +1,17 @@
+# Paths are resolved relative to the repository root.
+paths:
+  raw_data_dir: data/raw
+  interim_data_dir: data/interim
+  processed_data_dir: data/processed
+  reports_dir: reports
+
+historical_source:
+  # Select and document a source before ingestion begins.
+  name: null
+  url: null
+
+snapshots:
+  preserve_existing: true
+  partition_by_capture_date: true
+  timestamp_timezone: UTC
+
